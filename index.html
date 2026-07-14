@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1 style="color: rgb(255, 0, 0);">Temperature Converter 🌡️</h1>
+    <select id="thm" onchange="cng_thm()">
+    <option value="day">☀</option>
+    <option value="night">◍</option>
+    </select>
+</header>
+<main>
+    <div class="cont">
+    <div class="conv">
+    <input type="number" id="input" placeholder="Enter Temperature">
+    <select id="from">
+        <option value="c">℃</option>
+        <option value="f">℉</option>
+        <option value="k">K</option>
+    </select>
+    <select id="to">
+        <option value="c">℃</option>
+        <option value="f">℉</option>
+        <option value="k">K</option>
+    </select>
+    <br><button onclick="conv_temp()" id="convBtn">Convert</button>
+    <button onclick="reset()" id="resetBtn">Reset</button>
+    <h2>Answer:</h2>
+   <div id="result">(～￣▽￣)～</div>
+    <h2 style="text-align: center;">Formulas</h2>
+    <table class="formula">
+    <tr>
+        <th>From</th>
+        <th>To</th>
+        <th>Formula</th>
+    </tr>
+    <tr>
+        <td>℃</td>
+        <td>℉</td>
+        <td>°F = (°C × 9/5) + 32</td>
+    </tr>
+    <tr>
+        <td>℃</td>
+        <td>K</td>
+        <td>K = °C + 273.15</td>
+    </tr>
+    <tr>
+        <td>℉</td>
+        <td>℃</td>
+        <td>°C = (°F - 32) × 5/9</td>
+    </tr>
+    <tr>
+        <td>℉</td>
+        <td>K</td>
+        <td>K = (°F - 32) × 5/9 + 273.15</td>
+    </tr>
+    <tr>
+        <td>K</td>
+        <td>℃</td>
+        <td>°C = K - 273.15</td>
+    </tr>
+    <tr>
+        <td>K</td>
+        <td>℉</td>
+        <td>°F = (K - 273.15) × 9/5 + 32</td>
+    </tr>
+    </table>
+    </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

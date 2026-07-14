@@ -1,0 +1,135 @@
+header{
+    height: 60px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    background-color: #edebe9;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial sans-serif;
+    position:relative;
+}
+
+#ts{
+    position:absolute;
+    right:20px;
+
+    padding:8px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+body{
+    background-color: #ffffff;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.cont{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:50px;
+}
+
+.conv{
+    background:rgb(243, 242, 242);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+input,
+select,
+button{
+    padding:10px;
+    margin:10px;
+    font-size:16px;
+    cursor: pointer;
+}
+
+#result{
+    background: #ffffff;
+    width:300px;
+    height:60px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:20px auto;
+    font-size:18px;
+    font-weight:bold;
+}
+
+#convBtn{
+    background-color:#4CAF50;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-size:16px;
+}
+
+#convBtn:hover{
+    background-color:#45a049;
+}
+
+#resetBtn{
+    background-color:#ff4d4d;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-size:16px;
+    margin-left:10px;
+}
+
+#resetBtn:hover{
+    background-color:#e60000;
+}
+
+.formula{
+    font-size:14px;
+    border-collapse:collapse;
+    width:80%;
+    margin:auto;
+    text-align:center;
+}
+
+.formula th,
+.formula td{
+    border:1px solid #ccc;
+    padding:5px;
+}
+
+.nig-mode{
+    background-color:#3a3a3a;
+    color:white;
+}
+
+.nig-mode header{
+    background-color:#2a2a2a;
+    color:white;
+}
+
+.nig-mode .conv{
+    background-color:#2a2a2a;
+    color:white;
+}
+
+.nig-mode input,
+.nig-mode select{
+    background-color:#3a3a3a;
+    color:white;
+    border:1px solid #666;
+}
+
+.nig-mode #result{
+    background-color:#3a3a3a;
+    color:white;
+    border:1px solid #666;
+}
